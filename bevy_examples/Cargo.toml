@@ -10,7 +10,7 @@ exclude = ["assets/"]
 bevy_procedural_tilemaps = { path = "../bevy_procedural_tilemaps" }
 
 # ----- External dependencies
-bevy = { git = "https://github.com/bevyengine/bevy", rev= "d2f3b5d43c356d06d79228e99188e8f43cdf20c8" , default-features = false, features = [
+bevy = { git = "https://github.com/bevyengine/bevy", branch = "main" , default-features = false, features = [
 	"multi_threaded",
 	"bevy_asset",
 	"bevy_core_pipeline",

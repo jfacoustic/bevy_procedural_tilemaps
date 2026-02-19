@@ -35,4 +35,4 @@ tracing = "0.1.40"
 # Optional dependencies
 
 # Only enabled when the "bevy" feature is enabled
-bevy = { git = "https://github.com/bevyengine/bevy", rev= "d2f3b5d43c356d06d79228e99188e8f43cdf20c8" , optional = true, default-features = false }
+bevy = { git = "https://github.com/bevyengine/bevy", branch = "main" , optional = true, default-features = false }
