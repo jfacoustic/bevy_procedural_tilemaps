@@ -30,7 +30,7 @@ procedural_tilemaps_core = { version = "0.3.0", features = [
 ] }
 
 # ----- External dependencies
-bevy = { version = "0.18", default-features = false, features = [
+bevy = { git = "https://github.com/bevyengine/bevy", rev= "d2f3b5d43c356d06d79228e99188e8f43cdf20c8" , default-features = false, features = [
     "bevy_asset",
     "bevy_render",
     "bevy_camera",
